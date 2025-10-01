@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formularios</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <h1>Projeto formularios</h1>
+    <form class="main-form" action="">
+        <h3>Cadastro de Clientes</h3>
+        <label for="nome:">Nome:</label>
+        <input name="nome" id="nome" type="text" required/>
+
+        <label for="senha">Senha:</label>
+        <input type="password" name="senha" id="senha" required/>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="email@gmail.com" requiredt>
+
+        <label for="telefone">Telefone:</label>
+        <input type="tel" required>
+
+        <label for="mes">Mês:</label>
+        <input type="month" required>
+
+        <label for="horario">Horário:</label>
+        <input type="time" required>
+
+         <label for="cor">Cor:</label>
+        <input type="color" required>
+
+        <select name="seletor" id="seletor">
+            <option value="1">valor01</option>
+            <option value="2">valor02</option>
+            <option value="3">valor03</option>
+        </select>
+
+        <textarea name="" id="" cols="10" rows="10"></textarea>
+
+        <input type="submit" value="enviar">
+    </form>
+    <script src="js/script.js"></script>
+</body>
+</html>

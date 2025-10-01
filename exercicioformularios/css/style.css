@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+}
+
+.img {
+  background-color: #062d3e;
+  width: 50vw;
+}
+
+.img1 {
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding-block: 131px;
+  padding-inline: 80px;
+}
+
+.log {
+  font-size: 30px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  text-align: center;
+}
+
+.login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50vw;
+}
+
+.login form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.username {
+  font-size: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bold;
+}
+
+.btn-email {
+  width: 100%;
+}
+
+.password {
+  font-size: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bold;
+}
+
+.btn-password {
+  width: 100%;
+}
+
+.remember {
+  display: flex;
+  list-style: none;
+  gap: 50px;
+}
+
+.meRemember {
+  font-size: 17px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bold;
+}
+
+.esqueceu {
+  font-size: 17px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #1e57ff;
+}
+
+.entrar input {
+  background-color: #1e57ff;
+  border: none;
+  width: 100%;
+}
+
+.cadastro {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.naoTem {
+  font-size: 17px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.inscreva {
+  font-size: 17px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  color: #1e57ff;
+}
+
+.text {
+  font-size: 17px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: bold;
+  margin: -5px;
+}
+
+input {
+  padding-block: 10px;
+  padding-inline: 10px;
+  border-radius: 5px;
+  border: 2px #e7e7e7 solid;
+}
+
+.entrar input {
+  color: #ffffff;
+}

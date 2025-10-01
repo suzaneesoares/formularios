@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>datalist</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <form action="pages/dashboard.html">
+
+    <label for="cidade">Escolha uma cidade</label>
+    <input list="cidades" id="cidade"
+     name="cidade" placeholder="Digite ou escolha"/>
+    <datalist id="cidades">
+        <option value="São Paulo"></option>
+        <option value="Rio de Janeiro"></option>
+        <option value="Belo Horizonte"></option>
+        <option value="Curitiba"></option>
+        <option value="Porto Alegre"></option>
+    </datalist>
+    <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
